@@ -1,0 +1,12 @@
+services:
+  borealis:
+    container_name: borealis
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env.borealis
+    ports:
+      - "10004:10004"
+      - "11004:11004"
+    restart: unless-stopped
