@@ -6,6 +6,8 @@ services:
       dockerfile: Dockerfile
     env_file:
       - .env.borealis
+    volumes:
+      - ./borealis.json:/app/borealis.json
     ports:
       - "10004:10004"
       - "11004:11004"

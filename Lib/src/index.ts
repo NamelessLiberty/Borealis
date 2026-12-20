@@ -1,1 +1,1 @@
-export type { App as BorealisApp } from "../../Elysia/src/app";
+export type { App as BorealisApp } from "../../Elysia/src/app"
