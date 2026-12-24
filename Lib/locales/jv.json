@@ -1,0 +1,9 @@
+{
+  "borealis": {
+    "settings": {
+      "title": "Setelan Borealis",
+      "description": "Atur preferensi kanggo Borealis.",
+      "empty": "Durung ana setelan khusus Borealis sing diatur."
+    }
+  }
+}

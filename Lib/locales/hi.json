@@ -1,0 +1,9 @@
+{
+  "borealis": {
+    "settings": {
+      "title": "Borealis सेटिंग्स",
+      "description": "Borealis के लिए प्राथमिकताएं कॉन्फ़िगर करें।",
+      "empty": "अभी तक Borealis-विशिष्ट कोई सेटिंग कॉन्फ़िगर नहीं की गई है।"
+    }
+  }
+}

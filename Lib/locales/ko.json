@@ -1,0 +1,9 @@
+{
+  "borealis": {
+    "settings": {
+      "title": "Borealis 설정",
+      "description": "Borealis의 환경설정을 구성합니다.",
+      "empty": "아직 구성된 Borealis 전용 설정이 없습니다."
+    }
+  }
+}

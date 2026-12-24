@@ -1,0 +1,9 @@
+{
+  "borealis": {
+    "settings": {
+      "title": "Borealis の設定",
+      "description": "Borealis の環境設定を構成します。",
+      "empty": "Borealis 固有の設定はまだ構成されていません。"
+    }
+  }
+}

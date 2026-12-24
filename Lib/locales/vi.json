@@ -1,0 +1,9 @@
+{
+  "borealis": {
+    "settings": {
+      "title": "Cài đặt Borealis",
+      "description": "Cấu hình tùy chọn cho Borealis.",
+      "empty": "Chưa cấu hình cài đặt riêng cho Borealis."
+    }
+  }
+}

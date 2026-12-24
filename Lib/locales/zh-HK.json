@@ -1,0 +1,9 @@
+{
+  "borealis": {
+    "settings": {
+      "title": "Borealis 設定",
+      "description": "設定 Borealis 的偏好選項。",
+      "empty": "尚未設定 Borealis 的專屬設定。"
+    }
+  }
+}

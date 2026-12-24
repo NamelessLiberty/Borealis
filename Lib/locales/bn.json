@@ -1,0 +1,9 @@
+{
+  "borealis": {
+    "settings": {
+      "title": "Borealis সেটিংস",
+      "description": "Borealis-এর পছন্দসমূহ কনফিগার করুন।",
+      "empty": "এখনও Borealis-নির্দিষ্ট কোনো সেটিংস কনফিগার করা হয়নি।"
+    }
+  }
+}

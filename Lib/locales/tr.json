@@ -1,0 +1,9 @@
+{
+  "borealis": {
+    "settings": {
+      "title": "Borealis Ayarları",
+      "description": "Borealis için tercihleri yapılandırın.",
+      "empty": "Henüz Borealis uygulamasına özgü ayar yapılandırılmadı."
+    }
+  }
+}

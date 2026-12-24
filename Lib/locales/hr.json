@@ -1,0 +1,9 @@
+{
+  "borealis": {
+    "settings": {
+      "title": "Postavke aplikacije Borealis",
+      "description": "Konfigurirajte postavke za Borealis.",
+      "empty": "Još nisu konfigurirane postavke specifične za Borealis."
+    }
+  }
+}

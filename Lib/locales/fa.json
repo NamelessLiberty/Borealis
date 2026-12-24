@@ -1,0 +1,9 @@
+{
+  "borealis": {
+    "settings": {
+      "title": "تنظیمات Borealis",
+      "description": "تنظیم ترجیحات برای Borealis.",
+      "empty": "هنوز تنظیمات اختصاصی برای Borealis پیکربندی نشده است."
+    }
+  }
+}

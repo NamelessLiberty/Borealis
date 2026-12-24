@@ -1,0 +1,9 @@
+{
+  "borealis": {
+    "settings": {
+      "title": "Nastavení Borealis",
+      "description": "Upravte předvolby pro Borealis.",
+      "empty": "Pro Borealis zatím nejsou nastaveny žádné specifické volby."
+    }
+  }
+}

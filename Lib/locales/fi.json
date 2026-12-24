@@ -1,0 +1,9 @@
+{
+  "borealis": {
+    "settings": {
+      "title": "Sovelluksen Borealis asetukset",
+      "description": "Määritä sovelluksen Borealis asetukset.",
+      "empty": "Sovellukselle Borealis ei ole vielä määritetty omia asetuksia."
+    }
+  }
+}
