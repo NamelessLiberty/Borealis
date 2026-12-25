@@ -7,8 +7,9 @@ services:
     env_file:
       - .env.borealis
     volumes:
-      - ./borealis.json:/app/borealis.json
+      - ./borealis.json:/app/borealis.json:ro
     ports:
-      - "10004:10004"
-      - "11004:11004"
+      # Bound to loopback; use a reverse proxy on the host or shared network for external access.
+      - "127.0.0.1:10004:10004"
+      - "127.0.0.1:11004:11004"
     restart: unless-stopped
